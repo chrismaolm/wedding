@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>毛路明 ＆ 扶莹莹 · 婚礼相册邀请函</title>
+    <meta name="description" content="诚邀见证：2026.11.13（农历十月初五）安阳市汤阴县中翊酒店水晶厅 · 执子之手，与子偕老。" />
+    <meta property="og:title" content="毛路明 ＆ 扶莹莹 · 婚礼相册邀请函" />
+    <meta property="og:description" content="诚邀见证：2026.11.13（农历十月初五）安阳市汤阴县中翊酒店水晶厅 · 执子之手，与子偕老。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/images/wedding_ceremony_kiss_1793610176434.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    <script>
+      // Filter out noisy errors injected by client browser extensions (e.g. video sniffers, downloader extensions)
+      window.addEventListener('error', function (event) {
+        var fn = event.filename || '';
+        var msg = (event.message || '') + '';
+        var isExtension =
+          fn.indexOf('chrome-extension://') !== -1 ||
+          fn.indexOf('moz-extension://') !== -1 ||
+          fn.indexOf('safari-web-extension://') !== -1 ||
+          msg.indexOf('cross-origin frame') !== -1 ||
+          msg.indexOf('Blocked a frame with origin') !== -1;
+        if (isExtension) {
+          event.stopImmediatePropagation();
+          event.preventDefault();
+          return true;
+        }
+      }, true);
+
+      window.addEventListener('unhandledrejection', function (event) {
+        var reason = event.reason;
+        var msg = reason && (reason.message || reason.toString()) ? (reason.message || reason.toString()) : '';
+        var stack = reason && reason.stack ? reason.stack : '';
+        if (
+          msg.indexOf('cross-origin frame') !== -1 ||
+          msg.indexOf('Blocked a frame with origin') !== -1 ||
+          stack.indexOf('chrome-extension://') !== -1 ||
+          stack.indexOf('moz-extension://') !== -1
+        ) {
+          event.stopImmediatePropagation();
+          event.preventDefault();
+        }
+      });
+    </script>
+  </head>
+  <body class="bg-[#FAF8F5] text-stone-800 antialiased selection:bg-[#E8D5CE] selection:text-stone-900 overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,6 @@
+{
+  "name": "Serenade - 现代伞形轮盘婚礼相册 H5",
+  "description": "极简现代风移动端婚礼相册 H5，搭载丝滑伞形扇状轮盘交互、前后卡片渐进虚化模糊动效、自定义背景音乐与照片上传管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

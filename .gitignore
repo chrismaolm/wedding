@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.venv/
+venv/
+*.db
+__pycache__/
+*.pyc
+
+# 运行时数据与后台上传文件
+/data/
+backend/uploads/
+
+# 本地会话记忆,不公开
+AGENTS.md
