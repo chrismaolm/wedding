@@ -1,4 +1,4 @@
-# 婚礼电子相册 · 毛路明 & 扶莹莹
+# 婚礼电子相册 · x & x
 
 前台祝福相册（React + Vite + Tailwind）+ 后台管理端（`/admin.html`）+ Python FastAPI + MySQL 数据服务。
 
